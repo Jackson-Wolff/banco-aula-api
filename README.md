@@ -44,3 +44,6 @@ Banco Aula/
 
 ## Fluxo Git e Versionamento
 - Organizacao baseada em Git Flow com branches main, develop e branches especificas por funcionalidade.
+
+## Autor
+- Desenvolvido por Jackson Luis Wolff — Projeto Final Back End .NET.
