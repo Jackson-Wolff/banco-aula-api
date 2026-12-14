@@ -28,3 +28,8 @@ Banco Aula/
         ├── Repositories/        # Acesso a dados
         ├── Services/            # Regras de negócio
         └── Program.cs           # Configuração de DI, Swagger e Pipeline
+## Regras de Negocio Implementadas
+- CPF unico por cliente e encerramento de conta apenas com saldo zerado.
+- Validacao de saldo insuficiente no saque e transferencias atomicas entre contas.
+- Analise automatica de emprestimos (saldo >= 10% do solicitado) com Tabela Price a 2% a.m.
+- Emissao de cartao de credito, compras parceladas, fatura e bloqueio/desbloqueio.
