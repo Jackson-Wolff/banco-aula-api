@@ -37,3 +37,7 @@ Banco Aula/
 ## Tratamento Global de Erros
 - Padronizacao RFC 7807 (ProblemDetails) via ExceptionHandlingMiddleware.
 - Retornos HTTP semanticos: 400 (Validacao), 404 (Nao Encontrado), 409 (Conflito) e 422 (Regra de Negocio).
+
+## Modelo de Dados e Script SQL
+- Persistencia via Entity Framework Core e SQL Server com precisao decimal(12,2) e enums em texto.
+- Script idempotente disponivel em database/script_banco.sql.
