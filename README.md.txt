@@ -1,0 +1,30 @@
+# BancoAula API — Sistema de Gestão Bancária
+
+API RESTful desenvolvida em **.NET / C#**, **Entity Framework Core** e **SQL Server** para gestão de agências, clientes, contas bancárias, movimentações financeiras, empréstimos com Tabela Price e cartões de crédito.
+
+## Tecnologias Utilizadas
+
+- **.NET / ASP.NET Core Web API**
+- **Entity Framework Core** (Code First + Migrations)
+- **SQL Server**
+- **Swagger / OpenAPI**
+- Tratamento global de exceções padronizado com **RFC 7807 (`ProblemDetails`)**
+
+## Arquitetura do Projeto
+
+```text
+Banco Aula/
+├── database/
+│   └── script_banco.sql         # Script SQL idempotente gerado pelo EF Core
+└── src/
+    └── BancoAula.Api/
+        ├── Controllers/         # Endpoints REST
+        ├── Data/                # BancoContext e configurações EF Core
+        ├── Dtos/                # Contratos de entrada e saída
+        ├── Exceptions/          # Exceções de domínio (404, 409, 422)
+        ├── Middlewares/         # ExceptionHandlingMiddleware (ProblemDetails)
+        ├── Migrations/          # Histórico de migrations
+        ├── Models/              # Entidades e Enums
+        ├── Repositories/        # Acesso a dados
+        ├── Services/            # Regras de negócio
+        └── Program.cs           # Configuração de DI, Swagger e Pipeline
