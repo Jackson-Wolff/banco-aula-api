@@ -28,3 +28,22 @@ Banco Aula/
         ├── Repositories/        # Acesso a dados
         ├── Services/            # Regras de negócio
         └── Program.cs           # Configuração de DI, Swagger e Pipeline
+## Regras de Negocio Implementadas
+- CPF unico por cliente e encerramento de conta apenas com saldo zerado.
+- Validacao de saldo insuficiente no saque e transferencias atomicas entre contas.
+- Analise automatica de emprestimos (saldo >= 10% do solicitado) com Tabela Price a 2% a.m.
+- Emissao de cartao de credito, compras parceladas, fatura e bloqueio/desbloqueio.
+
+## Tratamento Global de Erros
+- Padronizacao RFC 7807 (ProblemDetails) via ExceptionHandlingMiddleware.
+- Retornos HTTP semanticos: 400 (Validacao), 404 (Nao Encontrado), 409 (Conflito) e 422 (Regra de Negocio).
+
+## Modelo de Dados e Script SQL
+- Persistencia via Entity Framework Core e SQL Server com precisao decimal(12,2) e enums em texto.
+- Script idempotente disponivel em database/script_banco.sql.
+
+## Fluxo Git e Versionamento
+- Organizacao baseada em Git Flow com branches main, develop e branches especificas por funcionalidade.
+
+## Autor
+- Desenvolvido por Jackson Luis Wolff � Projeto Final Back End .NET.
