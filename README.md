@@ -41,3 +41,6 @@ Banco Aula/
 ## Modelo de Dados e Script SQL
 - Persistencia via Entity Framework Core e SQL Server com precisao decimal(12,2) e enums em texto.
 - Script idempotente disponivel em database/script_banco.sql.
+
+## Fluxo Git e Versionamento
+- Organizacao baseada em Git Flow com branches main, develop e branches especificas por funcionalidade.
