@@ -1,6 +1,8 @@
 using System.Text.Json.Serialization;
 using BancoAula.Api.Data;
 using BancoAula.Api.Middlewares;
+using BancoAula.Api.Repositories;
+using BancoAula.Api.Services;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -13,6 +15,16 @@ builder.Services.AddControllers()
 
 builder.Services.AddDbContext<BancoContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("Padrao")));
+
+// Repositories
+builder.Services.AddScoped<IAgenciaRepository, AgenciaRepository>();
+builder.Services.AddScoped<IClienteRepository, ClienteRepository>();
+builder.Services.AddScoped<IContaRepository, ContaRepository>();
+
+// Services
+builder.Services.AddScoped<IAgenciaService, AgenciaService>();
+builder.Services.AddScoped<IClienteService, ClienteService>();
+builder.Services.AddScoped<IContaService, ContaService>();
 
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
