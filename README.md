@@ -33,3 +33,7 @@ Banco Aula/
 - Validacao de saldo insuficiente no saque e transferencias atomicas entre contas.
 - Analise automatica de emprestimos (saldo >= 10% do solicitado) com Tabela Price a 2% a.m.
 - Emissao de cartao de credito, compras parceladas, fatura e bloqueio/desbloqueio.
+
+## Tratamento Global de Erros
+- Padronizacao RFC 7807 (ProblemDetails) via ExceptionHandlingMiddleware.
+- Retornos HTTP semanticos: 400 (Validacao), 404 (Nao Encontrado), 409 (Conflito) e 422 (Regra de Negocio).
